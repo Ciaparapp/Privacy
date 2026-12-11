@@ -1,2 +1,2 @@
 # Privacy
-Pravacy page foreach app developed
+Privacy pages foreach app developed
